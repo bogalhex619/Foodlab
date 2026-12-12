@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><!-- Estrutura HTML: edita aqui os títulos, textos e secções. -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FoodLab | A Ciência no Prato</title>
+
+<link href="style.css" rel="stylesheet"/><!-- O CSS externo controla o aspeto da página. --></head>
+<body>
+<header>
+<div class="cabecalho">
+<div><h1>🥗 FoodLab</h1><p>A Ciência no Prato · Receitas, nutrientes e elementos químicos</p></div>
+<span class="selo">🧑‍💻 Web Development · 9.º ano</span>
+</div>
+</header>
+<nav aria-label="Navegação principal"><div class="nav-interno">
+<button class="aba ativa" data-pagina="receitas">🍽️ Receitas</button>
+<button class="aba" data-pagina="laboratorio">🧪 Laboratório</button>
+<button class="aba" data-pagina="periodica">⚛️ Elementos químicos</button>
+<button class="aba" data-pagina="quiz">🎯 Quiz</button>
+<button class="aba" data-pagina="desafios">💻 Missões dos alunos</button>
+<button class="aba" data-pagina="sobre">
+    ℹ️ Sobre o projeto
+</button>
+</div></nav>
+<main>
+<section class="pagina ativa" id="receitas">
+<h2>As nossas receitas</h2><p class="intro">Escolhe uma receita para conhecer os ingredientes e calcular a composição nutricional estimada.</p>
+<div class="grelha" id="lista-receitas"></div>
+<div class="painel" hidden="" id="detalhe-receita"></div>
+</section>
+<section class="pagina" id="laboratorio">
+<h2>Laboratório dos ingredientes</h2><p class="intro">Seleciona um ingrediente e descobre para que servem os seus nutrientes.</p>
+<div class="duas-colunas">
+<div class="painel"><h3>Ingredientes disponíveis</h3><div class="lista-ingredientes" id="lista-ingredientes"></div></div>
+<div class="painel"><h3>Ficha científica</h3><div aria-live="polite" id="ficha-ingrediente">Escolhe um ingrediente.</div></div>
+</div>
+</section>
+<section class="pagina" id="periodica">
+<h2>Elementos químicos na alimentação</h2><p class="intro">Seleciona um elemento para descobrir a sua função no organismo e algumas fontes alimentares. Esta é uma seleção, não a Tabela Periódica completa.</p>
+<div class="elementos" id="lista-elementos"></div>
+<div aria-live="polite" class="painel" id="ficha-elemento"></div>
+</section>
+<section class="pagina" id="quiz">
+<h2>Desafio: sabes o que comes?</h2><p class="intro">Responde às perguntas e verifica os teus conhecimentos.</p>
+<div id="perguntas"></div>
+<button class="btn" id="corrigir-quiz">Corrigir respostas</button>
+<button class="btn btn-sec" id="reiniciar-quiz">Recomeçar</button>
+<p aria-live="polite" class="feedback" id="resultado-quiz"></p>
+</section>
+<section class="pagina" id="desafios">
+<h2>Missões de programação · 9.º ano</h2><p class="intro">O site funciona, mas não está terminado. A tua equipa vai melhorá-lo!</p>
+<div class="painel">
+<h3>📋 Roteiro de consolidação</h3>
+<ol class="lista-tarefas">
+<li><strong>HTML:</strong> altera o título, cria uma secção «Sobre o projeto» e acrescenta informação sobre segurança alimentar.</li>
+<li><strong>CSS:</strong> modifica a paleta de cores, a apresentação dos cartões e a versão para telemóvel.</li>
+<li><strong>Arrays e objetos:</strong> acrescenta uma quarta receita e pelo menos dois ingredientes com os seus dados.</li>
+<li><strong>Funções:</strong> implementa um filtro de receitas pelo nome (desafio orientado).</li>
+<li><strong>DOM e eventos:</strong> cria um botão para aumentar ou diminuir o número de doses.</li>
+<li><strong>Ciência:</strong> investiga fontes credíveis, documenta-as e justifica as funções dos nutrientes.</li>
+<li><strong>Desafio extra:</strong> cria um pequeno formulário para o utilizador registar uma receita.</li>
+</ol>
+<p><strong>Entrega:</strong> ficheiro HTML funcional, capturas de ecrã, fontes científicas consultadas e uma breve apresentação das alterações realizadas.</p>
+</div>
+<div class="painel"><h3>💡 Atenção à ciência</h3><p>As proteínas, os hidratos de carbono e as gorduras são nutrientes. O ferro (Fe) e o cálcio (Ca) são elementos químicos. As vitaminas são compostos orgânicos. Não confundas estas categorias!</p><p>Para um projeto real, confirma os valores numa base alimentar de referência, como a <a href="https://portfir.insa.min-saude.pt/" rel="noopener noreferrer" target="_blank">PortFIR</a>. Os valores usados neste protótipo são aproximados e destinam-se a exercícios de programação.</p></div>
+</section>
+<section id="sobre" class="pagina">
+
+    <h2>Sobre o projeto</h2>
+
+    <p>
+        O FoodLab é um projeto desenvolvido
+        no curso de Web Development na Sharkcoders abrangendo conteúdos do 9.º ano no ambito das disciplinas das Ciências da Natureza e Fisico-Quimica.
+    </p>
+
+    <p>
+        O objetivo é explorar a relação entre
+        a alimentação, a ciência e a programação.
+    </p>
+    <p>
+        Equipa:
+        Gabriel
+    </p>
+
+</section>
+</main>
+<footer class="rodape">FoodLab · Modelo pedagógico de consolidação de HTML, CSS e JavaScript ·Curso Web Development-Sharkcoders</footer>
+
+<script src="script.js"></script><!-- O JavaScript externo cria os cartões e ativa os botões. --></body>
+</html>

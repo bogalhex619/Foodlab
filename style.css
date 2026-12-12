@@ -1,0 +1,58 @@
+/* FoodLab | Estilos visuais
+   Altera as cores em :root para personalizar a apresentação.
+   As regras @media adaptam a página a ecrãs pequenos e à impressão. */
+
+:root { --verde:#157b65; --verde-claro:#e7f6ef; --texto:#17312b; --cinza:#586b66; --fundo:#858d87; --branco:#fff; --borda:#dce8e1; --laranja:#ffb568; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.5; }
+    header { background:linear-gradient(115deg,#116c59,#229b7a); color:white; padding:25px max(20px,calc((100vw - 1120px)/2)); }
+    header h1 { margin:0; font-size:2.2rem; } header p { margin:5px 0 0; }
+    .cabecalho { display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+    .selo { border:1px solid #b7e8d5; background:#ffffff20; padding:8px 12px; border-radius:30px; font-size:0.88rem; }
+    nav { background:white; border-bottom:1px solid var(--borda); padding:10px 18px; position:sticky; top:0; z-index:5; }
+    .nav-interno { max-width:1120px; margin:auto; display:flex; flex-wrap:wrap; gap:9px; }
+    button, input, select { font:inherit; }
+    button { cursor:pointer; }
+    .aba { background:#eef4f0; border:1px solid transparent; border-radius:999px; color:var(--texto); padding:8px 14px; }
+    .aba.ativa { background:var(--verde); color:white; }
+    main { max-width:1120px; margin:25px auto; padding:0 18px 36px; }
+    section.pagina { display:none; } section.pagina.ativa { display:block; }
+    h2 { margin:0 0 7px; font-size:1.55rem; } h3 { margin:0 0 8px; }
+    .intro { color:var(--cinza); margin:0 0 20px; }
+    .grelha { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }
+    .cartao { background:var(--branco); border:1px solid var(--borda); border-radius:18px; overflow:hidden; box-shadow:0 7px 22px #0c33220b; }
+    .cartao .conteudo { padding:17px; } .cartao p { color:var(--cinza); margin:3px 0 13px; }
+    .ilustracao { min-height:143px; display:flex; justify-content:center; align-items:center; font-size:4.1rem; background:linear-gradient(135deg,#d9f3e7,#fff2dc); }
+    .btn { border:0; border-radius:10px; background:var(--verde); color:white; padding:10px 15px; font-weight:bold; }
+    .btn:hover { background:#0c5949; } .btn-sec { background:#edf5f0; color:var(--verde); border:1px solid #d4e8db; }
+    .btn-sec:hover { background:#d9ecdf; }
+    .etiqueta { display:inline-block; border-radius:20px; padding:4px 9px; background:#eff6f1; font-size:.8rem; color:#286954; }
+    .painel { background:white; border:1px solid var(--borda); padding:19px; border-radius:18px; margin-top:18px; }
+    .duas-colunas { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .item-ingrediente { border:1px solid var(--borda); background:white; border-radius:10px; padding:10px; text-align:left; }
+    .item-ingrediente:hover, .item-ingrediente.selecionado { border-color:var(--verde); background:var(--verde-claro); }
+    .lista-ingredientes { display:grid; grid-template-columns:repeat(2,1fr); gap:9px; }
+    .info { padding:15px; background:var(--verde-claro); border-radius:12px; }
+    .indicadores { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:16px 0; }
+    .indicador { text-align:center; background:#f4f8f5; border-radius:12px; padding:12px 5px; }
+    .indicador strong { display:block; font-size:1.35rem; color:var(--verde); }
+    .nota { font-size:.85rem; color:var(--cinza); }
+    .elementos { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:10px; }
+    .elemento { border:2px solid #cde4d7; background:white; border-radius:12px; padding:11px 4px; text-align:center; color:var(--texto); }
+    .elemento strong { display:block; font-size:1.7rem; } .elemento small { display:block; }
+    .elemento.ativo { border-color:var(--verde); background:var(--verde-claro); }
+    .form-grupo { margin:12px 0; }
+    label { display:block; font-weight:bold; margin-bottom:6px; }
+    input,select { border:1px solid #bccfc5; padding:10px; border-radius:8px; width:100%; background:white; }
+    .pergunta { border:1px solid var(--borda); border-radius:12px; margin-bottom:12px; padding:14px; }
+    .opcoes { display:flex; flex-wrap:wrap; gap:8px; margin-top:9px; }
+    .opcao { background:#f1f6f3; border:1px solid #dbe7df; border-radius:9px; padding:9px 12px; }
+    .opcao.escolhida { background:#d5efe1; border:2px solid var(--verde); }
+    .feedback { font-weight:bold; padding:8px 0; }
+    .lista-tarefas li { margin-bottom:9px; } .rodape { text-align:center; color:var(--cinza); padding:25px; font-size:.85rem; }
+    @media(max-width:800px) { .grelha { grid-template-columns:1fr 1fr; } .duas-colunas { grid-template-columns:1fr; } .elementos { grid-template-columns:repeat(3,1fr); } }
+    @media(max-width:530px) { .grelha { grid-template-columns:1fr; } .indicadores { grid-template-columns:repeat(2,1fr); } .lista-ingredientes { grid-template-columns:1fr; } header h1{font-size:1.7rem;} }
+    @media print { nav,.btn,.aba,#desafios { display:none !important; } .pagina { display:block !important; } }
+
+/* Substitui os antigos estilos inline dos painéis do laboratório. */
+#laboratorio .painel { margin-top: 0; }
